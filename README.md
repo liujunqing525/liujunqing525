@@ -1,8 +1,12 @@
-# CHI · Cognitive–Human Intelligence
+# CHI · Data Ontology | 数据本体论
+
+[Start with Data Ontology](https://chistatedata.com/data-ontology) · [Five examples for agents](https://chistatedata.com/examples/records.json) · [中文](#中文)
+
+**State data** preserve observations and unknowns. **State models** describe which states are possible. **Cognitive data** preserve rules, evidence requirements and the limits of reuse.
 
 **Don’t rediscover what the world already knows. Discover what has changed.**
 
-What can the next person or AI agent reuse when the question changes? At CHI, we publish observations, models and decision rules separately so others can check the evidence and reach their own conclusions.
+What can the next person or AI agent reuse when the question changes? At CHI (Cognitive–Human Intelligence), we invite you to test all three on the same print job.
 
 [Try it in your browser](https://chistatedata.com/open-r01/start) · [Agent entry · JSON](https://raw.githubusercontent.com/liujunqing525/chi-state-data/590478f442982ca2f7b496133af4a41434b06205/agent.json) · [Source](https://github.com/liujunqing525/chi-state-data/tree/590478f442982ca2f7b496133af4a41434b06205) · [中文](#中文)
 
@@ -39,6 +43,10 @@ To try your own case, use `modeling_template` in `model.json` to specify the sco
 ---
 
 ## 中文
+
+**[从《数据本体论》开始](https://chistatedata.com/data-ontology?lang=zh)** · [五个案例的机器可读目录](https://chistatedata.com/examples/records.json)
+
+状态数据记录观察与未知，状态模型表达哪些状态可能成立，认知数据保存判断依据、规则和适用条件。人和智能体可以从同一份记录出发，换个问题独立验证。
 
 **让下一位智能复用今天的认识。**
 
