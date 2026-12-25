@@ -6,7 +6,7 @@ What can the next person or AI agent reuse when the question changes? At CHI, we
 
 [Try it in your browser](https://chistatedata.com/open-r01/start) · [Agent entry · JSON](https://raw.githubusercontent.com/liujunqing525/chi-state-data/590478f442982ca2f7b496133af4a41434b06205/agent.json) · [Source](https://github.com/liujunqing525/chi-state-data/tree/590478f442982ca2f7b496133af4a41434b06205) · [中文](#中文)
 
-**Inventory with missing data** · [Three tasks on Hugging Face](https://huggingface.co/datasets/jyjh001-001/available-to-promise-inventory) · [Decision guide for agents](https://github.com/liujunqing525/liujunqing525/tree/main/skills/check-inventory-promise) · [Python release v1.0.1](https://github.com/liujunqing525/chi-state-data/releases/tag/v1.0.1)
+**How much stock can I promise?** · [Check reserved and damaged stock](https://github.com/liujunqing525/chi-state-data#how-to-calculate-available-stock-and-prevent-overselling) · [Three tasks on Hugging Face](https://huggingface.co/datasets/jyjh001-001/available-to-promise-inventory) · [Decision guide for agents](https://github.com/liujunqing525/liujunqing525/tree/main/skills/check-inventory-promise) · [Python release v1.0.1](https://github.com/liujunqing525/chi-state-data/releases/tag/v1.0.1)
 
 ## One record, two promises
 
@@ -42,7 +42,7 @@ To try your own case, use `modeling_template` in `model.json` to specify the sco
 
 **让下一位智能复用今天的认识。**
 
-**坏件未报，能否承诺交货？** · [三道合成业务题](https://huggingface.co/datasets/jyjh001-001/available-to-promise-inventory) · [Agent 复核指南](https://github.com/liujunqing525/liujunqing525/tree/main/skills/check-inventory-promise) · [Python 固定版](https://github.com/liujunqing525/chi-state-data/releases/tag/v1.0.1)
+**坏件未报，能否承诺交货？** · [可用库存与预留判断](https://github.com/liujunqing525/chi-state-data#中文) · [三道合成业务题](https://huggingface.co/datasets/jyjh001-001/available-to-promise-inventory) · [Agent 复核指南](https://github.com/liujunqing525/liujunqing525/tree/main/skills/check-inventory-promise) · [Python 固定版](https://github.com/liujunqing525/chi-state-data/releases/tag/v1.0.1)
 
 印坊印了 **5 张**，交付 **4 张**，损坏张数没有记录。同一批纸还能承诺交付 **2 张**吗？如果客户只要 **1 张**呢？
 
